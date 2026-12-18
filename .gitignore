@@ -1,0 +1,5 @@
+scripts/
+test/
+art/
+node_modules/
+__pycache__/

@@ -1,0 +1,11 @@
+{
+  "name": "@be/arrow-keep",
+  "version": "1.1.13",
+  "description": "Arrow Keep: shoot the raiders, grab their gold, and build the keep. Waves get harder, and each level offers a reward.",
+  "main": "index.js",
+  "config": { "standalone": true },
+  "jibo": { "main": "index.html", "type": "asset-pack", "display-name": "arrow-keep", "prompt": "Arrow Keep" },
+  "engines": { "node": ">=6.0" },
+  "syncDependencies": ["jibo", "@be/be-framework"],
+  "files": ["index.html", "index.js", "screen.js", "game.js"]
+}
