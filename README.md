@@ -1,10 +1,10 @@
-# Arrow Keep
+# Castle Attack
 
 Raiders follow one curving path to the keep. Drag your hero and he fires on his own. A box by the keep opens pictures of a tower, a wall, and a cannon, with a line under each one. Tap the one you can afford. The up arrows on a built box level it up. A new box appears at level 5, then again every five levels. Raiders shoot the hero or a defense, whichever is closer. The keep's health bar drops when a raider reaches the gate. Clear the path and the fight pauses so you can pick one reward. Later waves send more raiders. Your best wave stays on the robot.
 
 ## How to play
 
-1. Open **Arrow Keep** from Jibo's main menu, or say "Hey Jibo, arrow keep".
+1. Open **Castle Attack** from Jibo's main menu, or say "Hey Jibo, castle attack".
 2. Drag near the hero to move him. He shoots the nearest raider on his own. Your finger stays beside him, so it does not cover the character.
 3. The bar by the keep is its health. A raider who reaches the gate bites the keep. If the keep falls, the run is over.
 4. The bar over the hero is his health. Raiders shoot the closest of the hero or a defense, in a straight line. If the hero falls, the keep can still be standing.
@@ -47,4 +47,4 @@ The banner offers three rewards. You may see:
 
 5x1 BEam 3.2.1 or newer. No permissions requested.
 
-Arrow Keep is an original game by Social Play Systems, LLC (https://www.socialplaysystems.com). It does not sign in anywhere, and it is not made by Jibo Inc. or 5x1.
+Castle Attack is an original game by Social Play Systems, LLC (https://www.socialplaysystems.com). It does not sign in anywhere, and it is not made by Jibo Inc. or 5x1.

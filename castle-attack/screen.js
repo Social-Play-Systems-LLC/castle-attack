@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Arrow Keep on Jibo's 1280x720 face. Rules live in game.js.
+ * Castle Attack on Jibo's 1280x720 face. Rules live in game.js.
  * Drag the hero. He fires on his own. The keep's health bar drops when a raider reaches the gate.
  */
 var timers = require('timers');
@@ -24,11 +24,11 @@ var SPRITE = {
     arrow: { h: 72, ax: 0.5, ay: 0.1 }
 };
 
-module.exports = function createArrowKeepSkill(env) {
+module.exports = function createCastleAttackSkill(env) {
     var BeSkill = env.BeSkill;
     var jibo = env.jibo;
 
-    class ArrowKeepSkill extends BeSkill {
+    class CastleAttackSkill extends BeSkill {
         constructor(config) {
             super(config);
             this.view = null;
@@ -757,7 +757,7 @@ module.exports = function createArrowKeepSkill(env) {
 
             var view = views.createView('View', {
                 viewConfig: {
-                    type: 'View', id: 'arrow-keep', category: 'gui',
+                    type: 'View', id: 'castle-attack', category: 'gui',
                     ignoreSwipeDown: true, transitionStageOnly: true
                 },
                 componentConfigs: [
@@ -813,7 +813,7 @@ module.exports = function createArrowKeepSkill(env) {
                 self.startTick();
                 self.sync();
                 self.draw();
-                self.say('Arrow Keep. Drag your hero. Tap the box to build. Raiders shoot back.');
+                self.say('Castle Attack. Drag your hero. Tap the box to build. Raiders shoot back.');
             }, function () {
                 if (self.generation === generation && self.view === view) self.leave();
             }, function () {
@@ -935,7 +935,7 @@ module.exports = function createArrowKeepSkill(env) {
                     var finished = false;
                     var event = views.events.process;
                     var timer = timers.setTimeout(function () {
-                        finish(new Error('arrowkeep_close_timeout'));
+                        finish(new Error('castleattack_close_timeout'));
                     }, 2500);
                     function finish(error) {
                         if (finished) return;
@@ -949,11 +949,11 @@ module.exports = function createArrowKeepSkill(env) {
                         if (!view || view.state === 'destroyed') { finish(); return; }
                         var process = views._viewProcess;
                         if (process && (process.active || (process.processQueue && process.processQueue.length))) return;
-                        if (views.currentView !== view) { finish(new Error('arrowkeep_view_covered')); return; }
+                        if (views.currentView !== view) { finish(new Error('castleattack_view_covered')); return; }
                         views.changeView({ remove: true, transitionClose: views.TRANSITION.NONE }, function () {
-                            if (view.state !== 'destroyed') { finish(new Error('arrowkeep_view_retained')); return; }
+                            if (view.state !== 'destroyed') { finish(new Error('castleattack_view_retained')); return; }
                             finish();
-                        }, function () { finish(new Error('arrowkeep_view_close_failed')); });
+                        }, function () { finish(new Error('castleattack_view_close_failed')); });
                     }
                     event.on(attempt);
                     attempt();
@@ -966,7 +966,7 @@ module.exports = function createArrowKeepSkill(env) {
             this.closing.then(function () { done(); }, done);
         }
     }
-    return ArrowKeepSkill;
+    return CastleAttackSkill;
 };
 
 function drawField(g, state, now) {

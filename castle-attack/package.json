@@ -1,0 +1,11 @@
+{
+  "name": "@be/castle-attack",
+  "version": "1.2.0",
+  "description": "Castle Attack: shoot the raiders, grab their gold, and build the keep. Waves get harder, and each level offers a reward.",
+  "main": "index.js",
+  "config": { "standalone": true },
+  "jibo": { "main": "index.html", "type": "asset-pack", "display-name": "castle-attack", "prompt": "Castle Attack" },
+  "engines": { "node": ">=6.0" },
+  "syncDependencies": ["jibo", "@be/be-framework"],
+  "files": ["index.html", "index.js", "screen.js", "game.js"]
+}

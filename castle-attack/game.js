@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Arrow Keep. Raiders follow one curving path to the keep.
+ * Castle Attack. Raiders follow one curving path to the keep.
  * Drag the hero. He fires on his own. Towers you buy fire on their own.
  * A raider who reaches the gate hurts the keep.
  */
@@ -1179,7 +1179,7 @@ function step(state, dt) {
     return state;
 }
 
-var ArrowKeep = {
+var CastleAttack = {
     PATH: PATH,
     PADS: PADS,
     OFFERS: OFFERS,
@@ -1206,4 +1206,4 @@ var ArrowKeep = {
     wavePlan: wavePlan
 };
 
-if (typeof module !== 'undefined') module.exports = ArrowKeep;
+if (typeof module !== 'undefined') module.exports = CastleAttack;
