@@ -3,3 +3,5 @@ test/
 art/
 node_modules/
 __pycache__/
+phoenix/.skill-kit/
+phoenix/out/
